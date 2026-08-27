@@ -1,14 +1,10 @@
-// ============================================
-// HEADER — encolhe ao rolar
-// ============================================
+
 const header = document.getElementById('siteHeader');
 window.addEventListener('scroll', () => {
     header.classList.toggle('scrolled', window.scrollY > 40);
 });
 
-// ============================================
-// MENU MOBILE
-// ============================================
+
 const navToggle = document.getElementById('navToggle');
 const navMenu = document.getElementById('navMenu');
 
@@ -20,9 +16,6 @@ navMenu.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => navMenu.classList.remove('open'));
 });
 
-// ============================================
-// SCROLL REVEAL
-// ============================================
 const revealEls = document.querySelectorAll('.reveal');
 const revealObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
@@ -35,9 +28,6 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 revealEls.forEach(el => revealObserver.observe(el));
 
-// ============================================
-// GALERIA
-// ============================================
 const galleryItems = [
     { cat: 'box-braids', label: 'Box Braids', tag: 'Médias · clássicas', img: 'braids-self-imagens/box-braids.jpg' },
     { cat: 'box-braids', label: 'Box Braids longas', tag: 'Volume extra', img: 'braids-self-imagens/box-braids-longo.png' },
@@ -85,12 +75,7 @@ document.querySelectorAll('.tab-btn').forEach(btn => {
     });
 });
 
-// ============================================
-// CALENDÁRIO DE AGENDAMENTO
-// ============================================
-// Datas já ocupadas (exemplo — substitua pela integração real de agenda)
 const BLOCKED_DATES = {
-    // 'YYYY-M-D': ['lista de horários já ocupados nesse dia']
 };
 
 const HORARIOS_PADRAO = ['09:00', '10:00', '11:00', '13:00', '14:00', '15:00', '16:00', '17:00'];
@@ -233,12 +218,10 @@ document.getElementById('nextMonth').addEventListener('click', () => {
 
 renderCalendar();
 
-// ============================================
-// FORMULÁRIO — envia agendamento pelo WhatsApp
-// ============================================
+
 const bookingForm = document.getElementById('bookingForm');
 const formMsg = document.getElementById('formMsg');
-const NUMERO_WHATSAPP = '5511980942679'; // substitua pelo número real do salão
+const NUMERO_WHATSAPP = '5511967943295'; 
 
 bookingForm.addEventListener('submit', (e) => {
     e.preventDefault();
